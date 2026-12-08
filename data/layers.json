@@ -338,6 +338,10 @@
                     "audio": "assets/voices/voice_Donald.wav"
                 },
                 {
+                    "name": "Drexas",
+                    "audio": "assets/voices/voice_Drexas.wav"
+                },
+                {
                     "name": "Джигурда",
                     "audio": "assets/voices/voice_Dzhigurda.wav"
                 },
